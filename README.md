@@ -62,17 +62,6 @@ I enjoy solving practical problems with clear, well-tested code, and I'm working
   </a>
 </p>
 
-## <img src="assets/icon-award.svg" width="22" height="22" alt=""> Certifications
-
-<p>
-  <a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/certifications-mobile.svg">
-      <img src="assets/certifications.svg" width="100%" alt="Google IT Support Professional Certificate; CompTIA ITF+">
-    </picture>
-  </a>
-</p>
-
 ## <img src="assets/icon-mail.svg" width="22" height="22" alt=""> Contact
 
 <p>
