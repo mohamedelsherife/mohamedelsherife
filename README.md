@@ -1,12 +1,25 @@
-<p>
-<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" width="100%" align="top" alt="Mohamed Ramy Elsherife. Software engineering student. I build web applications with Laravel, and I’m learning to deploy them with Docker and Azure. Based in Benghazi, Libya."></picture></a>
-<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#about"><picture><source media="(max-width: 600px)" srcset="assets/about-mobile.webp"><img src="assets/about.webp" width="100%" align="top" alt="About. I study software engineering at the Libyan International Medical University, and most of what I build is web applications in Laravel. I like practical problems and code that is tested before it ships. In 2026 I also started on cloud and DevOps work, using Docker, Terraform and Azure. My goal is to work as a software engineer."></picture></a>
-<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#skills"><picture><source media="(max-width: 600px)" srcset="assets/skills-mobile.webp"><img src="assets/skills.webp" width="100%" align="top" alt="Technical skills. Languages: PHP, Python, JavaScript, Java, C++. Web: Laravel, Node.js, HTML and CSS, Tailwind CSS, Bootstrap. Data: MySQL, SQL Server, Redis, Pandas and NumPy. Cloud and tools: Docker, Terraform, Azure, GitHub Actions, Git."></picture></a>
-<a href="https://github.com/mohamedelsherife/Movie-rating-website"><picture><source media="(max-width: 600px)" srcset="assets/cinerate-mobile.webp"><img src="assets/cinerate.webp" width="100%" align="top" alt="CineRate. Laravel, MySQL, Tailwind CSS. A website for rating movies and TV series. Members sign up by email or Google, score titles from 1 to 10 and write reviews. I built all of it, with more than 130 automated tests."></picture></a>
-<a href="https://github.com/mohamedelsherife/university-portal-starter"><picture><source media="(max-width: 600px)" srcset="assets/university-portal-mobile.webp"><img src="assets/university-portal.webp" width="100%" align="top" alt="University Portal. Laravel, Blade, Bootstrap. A portal for managing a university’s departments, students, courses, professors and enrollments. Team project on a Laravel starter. I made the shared interface components and the department pages."></picture></a>
-<a href="https://github.com/mohamedelsherife/cloudscale-final"><picture><source media="(max-width: 600px)" srcset="assets/cloudscale-mobile.webp"><img src="assets/cloudscale.webp" width="100%" align="top" alt="CloudScale. Docker, Kubernetes, Terraform, GitHub Actions, Azure. A pipeline that tests a Node.js app, waits for approval and deploys it to Azure Kubernetes. Built by a team of three. I wrote the web app, its health check and the Dockerfile."></picture></a>
-<a href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version"><picture><source media="(max-width: 600px)" srcset="assets/census-mobile.webp"><img src="assets/census.webp" width="100%" align="top" alt="1954 Census Digitization. Python, OpenCV, Tesseract. A team is turning scanned Arabic census pages from 1954 into data. I wrote the scripts that straighten and clean each page. It is still in progress, and recognition is not accurate yet."></picture></a>
-<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#background"><picture><source media="(max-width: 600px)" srcset="assets/background-mobile.webp"><img src="assets/background.webp" width="100%" align="top" alt="Education and experience. Software Engineering, Libyan International Medical University, Benghazi, graduating 2027, GPA 3.91. Intern, Tatweer Research, August to September 2025."></picture></a>
-<a href="mailto:mohammedelsherife@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-mobile.webp"><img src="assets/contact.webp" width="100%" align="top" alt="Contact: mohammedelsherife@gmail.com"></picture></a>
-<a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-mobile.webp"><img src="assets/linkedin.webp" width="50%" align="top" alt="LinkedIn"></picture></a><a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.webp"><img src="assets/portfolio.webp" width="50%" align="top" alt="Portfolio"></picture></a>
-</p>
+# Hi, I'm Mohamed Ramy Elsherife
+
+**Software Engineering student** at the Libyan International Medical University, based in Benghazi, Libya.
+
+I build web applications, mostly with Laravel, and I'm learning to deploy them with Docker, Terraform and Azure. I like practical problems and code that is tested before it ships.
+
+[Portfolio](https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mohamed-elsherife-6574ab384/) &nbsp;·&nbsp; [Email](mailto:mohammedelsherife@gmail.com)
+
+### Tech stack
+
+<a href="https://github.com/mohamedelsherife?tab=repositories"><img src="assets/skills.svg" alt="PHP, Laravel, JavaScript, Node.js, HTML, CSS, Tailwind CSS, Bootstrap, Python, Java, C++, MySQL, Redis, Docker, Terraform, Azure, GitHub Actions, Git"></a>
+
+### Projects
+
+- **[CineRate](https://github.com/mohamedelsherife/Movie-rating-website)**: rate and review movies and TV series, with Google sign-in and an admin panel.<br>
+  `Laravel` `MySQL` `Tailwind CSS`
+
+- **[University Portal](https://github.com/mohamedelsherife/university-portal-starter)**: manage a university's departments, students, courses and enrollments. Team project; I built the shared UI components and the department pages.<br>
+  `Laravel` `Blade` `Bootstrap`
+
+- **[CloudScale](https://github.com/mohamedelsherife/cloudscale-final)**: test a web app and deploy it to Kubernetes on Azure. Team project; I wrote the app and its Dockerfile.<br>
+  `Docker` `Terraform` `GitHub Actions`
+
+- **[1954 Census Digitization](https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version)**: clean and read scanned Arabic census pages. Team project, still in progress; I wrote the image cleaning scripts.<br>
+  `Python` `OpenCV` `Tesseract`
