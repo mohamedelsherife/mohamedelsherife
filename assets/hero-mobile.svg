@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Mohamed Ramy Elsherife. Software Engineering Student. From first commit to deployment.">
-<rect x=".5" y=".5" width="599" height="399" rx="20" fill="#0E1A2E" stroke="#2A3D5C"/>
-<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
-<clipPath id="c"><rect x="1" y="1" width="598" height="398" rx="20"/></clipPath><g clip-path="url(#c)" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M488 264l-44 44l44 44" stroke="#1D3152"/><path d="M512 264l44 44l-44 44" stroke="#29446F"/></g><text x="44" y="104" font-size="58" font-weight="600" fill="#FFFFFF" letter-spacing="-1">Mohamed Ramy</text><text x="44" y="170" font-size="58" font-weight="600" fill="#FFFFFF" letter-spacing="-1">Elsherife</text><text x="44" y="226" font-size="30" font-weight="400" fill="#9DBCE6">Software Engineering Student</text><text x="44" y="290" font-size="26" font-weight="400" fill="#A9B6C9">From first commit</text><text x="44" y="324" font-size="26" font-weight="400" fill="#A9B6C9">to deployment.</text>
-</g>
-</svg>

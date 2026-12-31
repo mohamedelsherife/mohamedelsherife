@@ -1,71 +1,12 @@
 <p>
-  <a href="https://github.com/mohamedelsherife">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-      <img src="assets/hero.svg" width="100%" alt="Mohamed Ramy Elsherife. Software Engineering Student. From first commit to deployment.">
-    </picture>
-  </a>
-</p>
-
-## <img src="assets/icon-user.svg" width="22" height="22" alt=""> About me
-
-I'm a Software Engineering student at the Libyan International Medical University in Benghazi, Libya. I build web applications, mostly with Laravel, and I'm developing my cloud and DevOps skills with Docker, Terraform and Azure.
-
-I enjoy solving practical problems with clear, well-tested code, and I'm working toward a career as a software engineer.
-
-## <img src="assets/icon-code.svg" width="22" height="22" alt=""> Technical skills
-
-<p>
-  <a href="https://github.com/mohamedelsherife?tab=repositories">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/skills-mobile.svg">
-      <img src="assets/skills.svg" width="100%" alt="Languages: Python, PHP, JavaScript, Java, C++; Web: Laravel, Node.js, HTML5, CSS3, Tailwind CSS, Bootstrap; Data: MySQL, SQL Server, Redis, Pandas, NumPy; Cloud and tools: Docker, Terraform, Azure, GitHub Actions, Git">
-    </picture>
-  </a>
-</p>
-
-## <img src="assets/icon-folder.svg" width="22" height="22" alt=""> Featured projects
-
-<p>
-  <a href="https://github.com/mohamedelsherife/Movie-rating-website">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-movie-mobile.svg">
-      <img src="assets/project-movie.svg" width="100%" alt="Movie Rating Website: Rate and review movies and TV series, with Google sign-in and an admin panel. Laravel, MySQL, Tailwind CSS">
-    </picture>
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/mohamedelsherife/cloudscale-final">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-cloudscale-mobile.svg">
-      <img src="assets/project-cloudscale.svg" width="100%" alt="CloudScale: Team project that tests a containerized web app and deploys it to Azure Kubernetes. Docker, Terraform, GitHub Actions">
-    </picture>
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/mohamedelsherife/yahay">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-student-mobile.svg">
-      <img src="assets/project-student.svg" width="100%" alt="Student Information System: Course registration with seat limits, schedule clash checks and grades. Laravel, SQLite, Pest">
-    </picture>
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/project-census-mobile.svg">
-      <img src="assets/project-census.svg" width="100%" alt="1954 Census Digitization: Team project in progress: cleaning and reading scanned Arabic census pages. Python, OpenCV, Tesseract">
-    </picture>
-  </a>
-</p>
-
-## <img src="assets/icon-mail.svg" width="22" height="22" alt=""> Contact
-
-<p>
-  <a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/"><img src="assets/button-linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:mohammedelsherife@gmail.com"><img src="assets/button-email.svg" alt="Email"></a>
-  <a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/"><img src="assets/button-portfolio.svg" alt="Portfolio"></a>
+<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" width="100%" align="top" alt="Mohamed Ramy Elsherife. Software engineering student. I build web applications with Laravel, and I’m learning to deploy them with Docker and Azure. Based in Benghazi, Libya."></picture></a>
+<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#about"><picture><source media="(max-width: 600px)" srcset="assets/about-mobile.webp"><img src="assets/about.webp" width="100%" align="top" alt="About. I study software engineering at the Libyan International Medical University, and most of what I build is web applications in Laravel. I like practical problems and code that is tested before it ships. In 2026 I also started on cloud and DevOps work, using Docker, Terraform and Azure. My goal is to work as a software engineer."></picture></a>
+<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#skills"><picture><source media="(max-width: 600px)" srcset="assets/skills-mobile.webp"><img src="assets/skills.webp" width="100%" align="top" alt="Technical skills. Languages: PHP, Python, JavaScript, Java, C++. Web: Laravel, Node.js, HTML and CSS, Tailwind CSS, Bootstrap. Data: MySQL, SQL Server, Redis, Pandas and NumPy. Cloud and tools: Docker, Terraform, Azure, GitHub Actions, Git."></picture></a>
+<a href="https://github.com/mohamedelsherife/Movie-rating-website"><picture><source media="(max-width: 600px)" srcset="assets/cinerate-mobile.webp"><img src="assets/cinerate.webp" width="100%" align="top" alt="CineRate. Laravel, MySQL, Tailwind CSS. A website for rating movies and TV series. Members sign up by email or Google, score titles from 1 to 10 and write reviews. I built all of it, with more than 130 automated tests."></picture></a>
+<a href="https://github.com/mohamedelsherife/university-portal-starter"><picture><source media="(max-width: 600px)" srcset="assets/university-portal-mobile.webp"><img src="assets/university-portal.webp" width="100%" align="top" alt="University Portal. Laravel, Blade, Bootstrap. A portal for managing a university’s departments, students, courses, professors and enrollments. Team project on a Laravel starter. I made the shared interface components and the department pages."></picture></a>
+<a href="https://github.com/mohamedelsherife/cloudscale-final"><picture><source media="(max-width: 600px)" srcset="assets/cloudscale-mobile.webp"><img src="assets/cloudscale.webp" width="100%" align="top" alt="CloudScale. Docker, Kubernetes, Terraform, GitHub Actions, Azure. A pipeline that tests a Node.js app, waits for approval and deploys it to Azure Kubernetes. Built by a team of three. I wrote the web app, its health check and the Dockerfile."></picture></a>
+<a href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version"><picture><source media="(max-width: 600px)" srcset="assets/census-mobile.webp"><img src="assets/census.webp" width="100%" align="top" alt="1954 Census Digitization. Python, OpenCV, Tesseract. A team is turning scanned Arabic census pages from 1954 into data. I wrote the scripts that straighten and clean each page. It is still in progress, and recognition is not accurate yet."></picture></a>
+<a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/#background"><picture><source media="(max-width: 600px)" srcset="assets/background-mobile.webp"><img src="assets/background.webp" width="100%" align="top" alt="Education and experience. Software Engineering, Libyan International Medical University, Benghazi, graduating 2027, GPA 3.91. Intern, Tatweer Research, August to September 2025."></picture></a>
+<a href="mailto:mohammedelsherife@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-mobile.webp"><img src="assets/contact.webp" width="100%" align="top" alt="Contact: mohammedelsherife@gmail.com"></picture></a>
+<a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-mobile.webp"><img src="assets/linkedin.webp" width="50%" align="top" alt="LinkedIn"></picture></a><a href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.webp"><img src="assets/portfolio.webp" width="50%" align="top" alt="Portfolio"></picture></a>
 </p>

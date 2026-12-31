@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 104" width="830" height="104" role="img" aria-label="CloudScale: Team project that tests a containerized web app and deploys it to Azure Kubernetes. Docker, Terraform, GitHub Actions">
-<rect x=".5" y=".5" width="829" height="103" rx="14" fill="#0E1A2E" stroke="#2A3D5C"/>
-<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
-<g transform="translate(36 36) scale(1.333)" fill="none" stroke="#9DBCE6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></g><text x="92" y="47" font-size="19" font-weight="600" fill="#FFFFFF">CloudScale</text><text text-anchor="end" x="794" y="46" font-size="14" font-weight="400" fill="#9DBCE6">Docker  ·  Terraform  ·  GitHub Actions</text><text x="92" y="74" font-size="15" font-weight="400" fill="#CDD7E5">Team project that tests a containerized web app and deploys it to Azure Kubernetes.</text>
-</g>
-</svg>
